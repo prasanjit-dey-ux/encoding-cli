@@ -1,33 +1,18 @@
-# Encoder
+# 🟦 ENCODER CLI
 
-A lightweight CLI for converting data between Text, Hex, Base64, and Base58. Built with Bun and TypeScript.
+A fast, interactive multi-format encoding tool built with **Bun** and **TypeScript**.
 
-## 🛠 Features
-- **Interactive**: Step-by-step prompts for format and value.
-- **Multi-format**: Convert once, see all encodings simultaneously.
-- **Fast**: Runs natively on the Bun runtime.
+## Features
+- Interactive CLI with Cyan ASCII interface.
+- Supports **Text, Hex, Base64, and Base58**.
+- Built with zero dependencies (using Bun-native APIs).
 
-## 🚀 Getting Started
+## Installation
+1. Clone the repo.
+2. Run `bun install`.
+3. Run `bun dev` to start.
 
-**Run locally:**
-```bash
-bun dev
+## Usage
+Select your input format, paste your value, and get all encodings instantly.
 
-Install as a global command:
-
-chmod +x src/index.ts
-
-sudo ln -s $(pwd)/src/index.ts /usr/local/bin/encoder
-
-Now just run encoder from any directory.
-
-```
-
-📂 Project Structure
-src/encoders/ - Logic for each encoding type.
-
-src/convert.ts - Main conversion engine.
-
-src/index.ts - Interactive CLI loop.
-
-MIT
+If you like it start the repo.
